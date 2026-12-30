@@ -83,7 +83,7 @@ struct CompositorPool {
 impl CompositorPool {
     fn new(size: usize, arena_capacity: usize) -> Self {
         println!(
-            "\x1b[1;32m[MAGI-ARENA]\x1b[0m initializing compositor pool ({} threads)...",
+            "\x1b[1;32m[NERV-ARENA]\x1b[0m initializing compositor pool ({} threads)...",
             size
         );
 
@@ -135,7 +135,7 @@ fn main() {
     println!("\x1b[1;34m[SYSTEM]\x1b[0m MAGI ARENA COMPOSITOR BOOTING");
     let pool = CompositorPool::new(4, 1024 * 1024);
     let total_used = pool.shutdown();
-    println!("\x1b[1;32m[MAGI-ARENA]\x1b[0m shutdown complete ({total_used} bytes bumped)");
+    println!("\x1b[1;32m[NERV-ARENA]\x1b[0m shutdown complete ({total_used} bytes bumped)");
 }
 
 #[cfg(test)]

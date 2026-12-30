@@ -1,4 +1,4 @@
-# magi-arena
+# nerv-arena
 
 Thread-safe bump memory arena and worker pool written in Rust using `std::alloc` and `Arc<Mutex<MemoryArena>>`.
 
@@ -12,8 +12,8 @@ cargo run
 ## Build
 
 ```bash
-git clone https://github.com/XcrusoX/magi-arena.git
-cd magi-arena
+git clone https://github.com/XcrusoX/nerv-arena.git
+cd nerv-arena
 cargo build --release
 ```
 
